@@ -1,5 +1,12 @@
 # AWS Certified Cloud Practitioner (CLF-C02) & AI Practitioner (AIF-C01) — All-in-One Master Exam Prep
 
+<p align="center">
+  <a href="https://haleimo.github.io/aws-cloud-ai-practitioner-prep/">
+    <img src="./assets/hero-banner.png" alt="Master Both AWS Cloud & AI Exams — Interactive Console & Study Book" width="100%">
+  </a>
+</p>
+
+
 [![Live Interactive Console](https://img.shields.io/badge/Live_Web_App-Launch_Exam_Simulator-0EA5E9?style=for-the-badge)](https://haleimo.github.io/aws-cloud-ai-practitioner-prep/)
 [![AWS CLF-C02](https://img.shields.io/badge/AWS-Cloud_Practitioner_(CLF--C02)-F59E0B?style=for-the-badge)](#exam-blueprints-at-a-glance)
 [![AWS AIF-C01](https://img.shields.io/badge/AWS-AI_Practitioner_(AIF--C01)-10B981?style=for-the-badge)](#exam-blueprints-at-a-glance)
